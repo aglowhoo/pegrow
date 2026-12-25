@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- アプリ一覧のアイコン。端末の明るさが変わっても同じ色 -->
+    <color name="icon_background">#FFFFFFFF</color>
+    <color name="icon_mark">#FF3F5A7A</color>
+    <color name="icon_line">#FFA9ADB5</color>
+    <!-- 起動画面。暗いときは values-night -->
+    <color name="splash_mark">#FF3F5A7A</color>
+    <color name="splash_line">#FFA9ADB5</color>
+</resources>

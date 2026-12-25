@@ -1,0 +1,92 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  起動画面の動き：行が上から順に下から浮かび、最後に「+」の縦棒が伸びる（合計 0.5 秒）。
+  形はアプリのアイコン（ic_launcher_foreground）と同じ
+-->
+<animated-vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt">
+    <aapt:attr name="android:drawable">
+        <vector android:width="288dp" android:height="288dp"
+            android:viewportWidth="108" android:viewportHeight="108">
+            <group android:name="row1" android:translateY="6">
+                <path android:name="mark1" android:fillColor="@color/splash_mark" android:fillAlpha="0"
+                    android:pathData="M34,35h6a2,2 0 0,1 0,4h-6a2,2 0 0,1 0,-4z" />
+                <path android:name="line1" android:fillColor="@color/splash_line" android:fillAlpha="0"
+                    android:pathData="M51,35h23a2,2 0 0,1 0,4h-23a2,2 0 0,1 0,-4z" />
+            </group>
+            <group android:name="row2" android:translateY="6">
+                <path android:name="mark2" android:fillColor="@color/splash_mark" android:fillAlpha="0"
+                    android:pathData="M34,52h6a2,2 0 0,1 0,4h-6a2,2 0 0,1 0,-4z" />
+                <path android:name="line2" android:fillColor="@color/splash_line" android:fillAlpha="0"
+                    android:pathData="M51,52h16a2,2 0 0,1 0,4h-16a2,2 0 0,1 0,-4z" />
+            </group>
+            <group android:name="row3" android:translateY="6">
+                <path android:name="mark3" android:fillColor="@color/splash_mark" android:fillAlpha="0"
+                    android:pathData="M34,69h6a2,2 0 0,1 0,4h-6a2,2 0 0,1 0,-4z" />
+            </group>
+            <group android:name="upright" android:pivotX="37" android:pivotY="71" android:scaleY="0">
+                <path android:fillColor="@color/splash_mark"
+                    android:pathData="M35,68a2,2 0 0,1 4,0v6a2,2 0 0,1 -4,0z" />
+            </group>
+        </vector>
+    </aapt:attr>
+
+    <target android:name="row1">
+        <aapt:attr name="android:animation">
+            <objectAnimator android:propertyName="translateY" android:valueFrom="6" android:valueTo="0"
+                android:valueType="floatType" android:duration="220"
+                android:interpolator="@android:interpolator/linear_out_slow_in" />
+        </aapt:attr>
+    </target>
+    <target android:name="mark1">
+        <aapt:attr name="android:animation">
+            <objectAnimator android:propertyName="fillAlpha" android:valueFrom="0" android:valueTo="1"
+                android:valueType="floatType" android:duration="220" />
+        </aapt:attr>
+    </target>
+    <target android:name="line1">
+        <aapt:attr name="android:animation">
+            <objectAnimator android:propertyName="fillAlpha" android:valueFrom="0" android:valueTo="1"
+                android:valueType="floatType" android:duration="220" />
+        </aapt:attr>
+    </target>
+    <target android:name="row2">
+        <aapt:attr name="android:animation">
+            <objectAnimator android:propertyName="translateY" android:valueFrom="6" android:valueTo="0"
+                android:valueType="floatType" android:startOffset="100" android:duration="220"
+                android:interpolator="@android:interpolator/linear_out_slow_in" />
+        </aapt:attr>
+    </target>
+    <target android:name="mark2">
+        <aapt:attr name="android:animation">
+            <objectAnimator android:propertyName="fillAlpha" android:valueFrom="0" android:valueTo="1"
+                android:valueType="floatType" android:startOffset="100" android:duration="220" />
+        </aapt:attr>
+    </target>
+    <target android:name="line2">
+        <aapt:attr name="android:animation">
+            <objectAnimator android:propertyName="fillAlpha" android:valueFrom="0" android:valueTo="1"
+                android:valueType="floatType" android:startOffset="100" android:duration="220" />
+        </aapt:attr>
+    </target>
+    <target android:name="row3">
+        <aapt:attr name="android:animation">
+            <objectAnimator android:propertyName="translateY" android:valueFrom="6" android:valueTo="0"
+                android:valueType="floatType" android:startOffset="200" android:duration="220"
+                android:interpolator="@android:interpolator/linear_out_slow_in" />
+        </aapt:attr>
+    </target>
+    <target android:name="mark3">
+        <aapt:attr name="android:animation">
+            <objectAnimator android:propertyName="fillAlpha" android:valueFrom="0" android:valueTo="1"
+                android:valueType="floatType" android:startOffset="200" android:duration="220" />
+        </aapt:attr>
+    </target>
+    <target android:name="upright">
+        <aapt:attr name="android:animation">
+            <objectAnimator android:propertyName="scaleY" android:valueFrom="0" android:valueTo="1"
+                android:valueType="floatType" android:startOffset="300" android:duration="200"
+                android:interpolator="@android:interpolator/linear_out_slow_in" />
+        </aapt:attr>
+    </target>
+</animated-vector>

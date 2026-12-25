@@ -1,0 +1,23 @@
+{
+  "format": "dot-list-backup",
+  "formatVersion": 1,
+  "savedAt": "2026-12-25T03:15:30.123Z",
+  "appVersion": "0.1.0",
+  "lists": [
+    {
+      "id": "list-1",
+      "name": "買うもの",
+      "color": "ai",
+      "items": [
+        { "id": "item-1", "text": "牛乳", "done": true },
+        { "id": "item-2", "text": "電球（E26、電球色）", "done": false }
+      ]
+    },
+    {
+      "id": "list-2",
+      "name": "観たい",
+      "color": "azuki",
+      "items": []
+    }
+  ]
+}

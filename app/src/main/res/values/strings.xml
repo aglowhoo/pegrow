@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Pegrow</string>
+    <string name="clear_done">チェック済みを削除</string>
+    <string name="deleted">削除しました</string>
+    <string name="first_list_name">新しいリスト</string>
+    <string name="name_and_color">名前と色</string>
+    <string name="delete_list">リストを削除</string>
+    <string name="cancel">キャンセル</string>
+    <string name="decide">決定</string>
+    <!-- 画面ではアイコンで出す。読み上げ用 -->
+    <string name="delete">削除</string>
+    <string name="undo">元に戻す</string>
+    <!-- 読み上げ用。見本の言葉 -->
+    <string name="menu">メニュー</string>
+    <string name="toggle_done">完了にする、戻す</string>
+    <string name="write">書く</string>
+    <string name="new_item">新しい項目</string>
+    <string name="add_tab">タブを追加</string>
+    <!-- 読み上げ用 -->
+    <string name="list_name">名前</string>
+    <!-- 読み上げ用。色の名前 -->
+    <string name="color_ai">藍</string>
+    <string name="color_koke">苔</string>
+    <string name="color_azuki">小豆</string>
+    <string name="color_karashi">芥子</string>
+    <string name="color_fujinezu">藤鼠</string>
+    <string name="color_sumi">墨</string>
+
+    <string name="settings">設定</string>
+    <!-- 読み上げ用 -->
+    <string name="back">戻る</string>
+    <string name="section_display">表示</string>
+    <string name="theme">テーマ</string>
+    <string name="theme_system">端末に合わせる</string>
+    <string name="theme_light">ライト</string>
+    <string name="theme_dark">ダーク</string>
+    <string name="color_style">配色</string>
+    <string name="color_style_list">リストの色</string>
+    <string name="color_style_mono">モノクローム</string>
+    <string name="section_backup">バックアップ</string>
+    <string name="export_title">バックアップを書き出し</string>
+    <string name="export_summary">すべてのリストを、バックアップ用のファイルにまとめて保存します</string>
+    <string name="import_title">バックアップを読み込み</string>
+    <string name="import_summary">保存しておいたバックアップからリストを元に戻します（今のリストは置き換わります）</string>
+    <string name="section_other">そのほか</string>
+    <string name="licenses">ライセンス</string>
+    <string name="licenses_summary">ライブラリのライセンスを表示します</string>
+    <string name="license_libraries_title">AndroidX・Jetpack Compose・Kotlin・Material アイコンなど</string>
+    <string name="license_libraries_about">ライブラリとアイコン。Apache License 2.0</string>
+
+    <string name="restore_title">バックアップから復元</string>
+    <string name="restore_text">「%1$s」から復元します。\n書き出し：%2$s・%3$d\u00A0リスト、%4$d\u00A0件\n今のリスト（%5$d\u00A0リスト、%6$d\u00A0件）はすべて置き換えられ、元に戻せません。</string>
+    <string name="restore">復元</string>
+    <!-- ファイルの名前が分からないとき -->
+    <string name="chosen_file">選んだファイル</string>
+
+    <string name="backup_written">バックアップを書き出しました</string>
+    <string name="backup_write_failed">バックアップを書き出せませんでした</string>
+    <string name="restored">リストを復元しました（%1$d\u00A0リスト、%2$d\u00A0件）</string>
+    <string name="not_backup">バックアップファイルではありません</string>
+    <string name="newer_backup">新しい版で作ったバックアップは読み込めません</string>
+    <string name="read_failed">読み込めませんでした</string>
+</resources>
